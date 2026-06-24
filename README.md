@@ -1,5 +1,13 @@
 # Agent Dock
 
+## Main Changes Since `master`
+
+- Queued chat messages are now supported in the chat input and session flow.
+- MCP servers now show live status rings backed by backend status checks.
+- OpenCode TODO output is rendered as a structured task list instead of raw JSON.
+- OpenCode reasoning blocks display correctly again.
+- Git commit message generation is faster.
+
 Agent Dock brings widely used AI coding agents into a unified GUI that follows the active JetBrains IDE theme.
 
 The project's goal is to deliver a rich GUI experience for AI agents within JetBrains IDEs, including features absent from other JetBrains AI plugins, such as live token usage updates directly in the chat interface and switching between AI agents within the same chat while preserving session context.
